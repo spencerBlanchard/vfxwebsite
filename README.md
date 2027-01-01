@@ -6,7 +6,7 @@ A standalone static recreation of the public Wix site inspected on November 13, 
 
 | File or folder | Purpose |
 | --- | --- |
-| `index.html` | Home page, video background, About Me, and seven project posters |
+| `index.html` | Home page, video background, About Me, and eight project posters |
 | `css/styles.css` | Shared desktop and mobile layout, colors, typography, and spacing |
 | `js/main.js` | Mobile menu, background pause button, reduced-motion handling, and pausing other reels |
 | `demo-reel/index.html` | Four video reels and the complete technical breakdown |
@@ -18,6 +18,7 @@ A standalone static recreation of the public Wix site inspected on November 13, 
 | `assets/images/` | Local headshot, posters, reel thumbnails, blog photographs, and original GIF animations |
 | `assets/videos/` | Local MP4 reels, home background, and blog demonstration |
 | `assets/media-sources.json` | Record of the public source URLs for copied media; it is not used by the site |
+| `favicon.ico` and `assets/icons/` | Komodo dragon browser-tab icons and Apple touch icon |
 | `.nojekyll` | Tells GitHub Pages to publish the static files directly |
 | `CNAME.example` | Optional custom-domain file; rename only when configuring the domain |
 | `404.html` | Basic missing-page fallback |
@@ -74,7 +75,7 @@ Nothing in this package has changed your DNS, published a repository, or cancele
 
 ## Migration notes
 
-- The existing text was retained; this is a migration, not a resume or biography update.
+- The About Me text highlights professional experience, including Industrial Light & Magic, with a shorter reference to the Computer Science degree.
 - The dark navigation bar, home video, white About Me and projects sections, black reel page, and blog content were recreated with maintainable CSS. Wix's exact fonts, player overlays, and layout engine are not included, so this is a close visual recreation rather than a pixel-exact export.
 - All site-owned images, GIFs, and videos referenced by these pages are local copies. The behind-the-scenes YouTube embed and outgoing project/video/article links still need an internet connection.
 - The blog is static. Wix comments, likes, view counts, member accounts, Wix analytics, and Wix editing tools are not reproduced. No contact form was present in the inspected pages.

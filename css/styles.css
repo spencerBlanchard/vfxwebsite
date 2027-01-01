@@ -33,9 +33,10 @@ button { font:inherit; cursor:pointer; }
 .about-copy p { margin:0 0 30px; }
 .about-copy p:last-child { margin:0; }
 .projects { padding-bottom:95px; }
-.project-grid { display:flex; flex-wrap:wrap; gap:34px; justify-content:center; padding-top:25px; }
-.project-poster { flex:0 1 267px; }
-.project-poster img { width:267px; height:auto; aspect-ratio:267/397; object-fit:cover; }
+.project-grid { display:flex; flex-wrap:wrap; gap:34px; justify-content:center; align-items:flex-start; padding-top:25px; }
+/* Three columns; justify-content centers the final pair without changing order. */
+.project-poster { flex:0 0 calc((100% - 68px) / 3); max-width:267px; min-width:0; }
+.project-poster img { width:100%; height:auto; aspect-ratio:2/3; object-fit:contain; background:#0a151b; }
 .project-poster a { display:block; transition:transform .2s; }
 .project-poster a:hover { transform:translateY(-4px); }
 .reel-page { background:#000; color:#fff; }
